@@ -26,7 +26,7 @@ jobs:
       - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
         with:
           repository: NousResearch/hermes-agent
-          ref: 04dd80a977f40b05e5b2054111747af07a61886a
+          ref: a6d60eda2aa6d0bf59189a79647ca8e35600a141 # v0.23.6
           path: .hermes-agent
       - uses: actions/setup-python@a309ff8b426b58ec0e2a45f0f869d46889d02405 # v6.2.0
         with:
